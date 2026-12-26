@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="56" viewBox="0 0 420 56">
+  <defs>
+    <linearGradient id="rgb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2d55"/>
+      <stop offset="0.16" stop-color="#ff9f2d"/>
+      <stop offset="0.33" stop-color="#f2ff2d"/>
+      <stop offset="0.5" stop-color="#2dff8f"/>
+      <stop offset="0.68" stop-color="#2dd6ff"/>
+      <stop offset="0.84" stop-color="#8b5bff"/>
+      <stop offset="1" stop-color="#ff2de0"/>
+      <animateTransform attributeName="gradientTransform" type="rotate"
+        values="0 0.5 0.5;360 0.5 0.5" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-1 0; 1 0" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9ff0ff"/>
+      <stop offset="0.5" stop-color="#37a6ff"/>
+      <stop offset="1" stop-color="#1a4fc4"/>
+    </linearGradient>
+    <linearGradient id="winGloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="blur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+
+    <clipPath id="round">
+      <rect width="420" height="56" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="3" y="2" width="414" height="52" rx="14" fill="url(#rgb)" filter="url(#blur)" opacity="0.55"/>
+  <rect width="420" height="56" rx="14" fill="#050505"/>
+  <rect x="1.25" y="1.25" width="417.5" height="53.5" rx="13" fill="none"
+        stroke="url(#rgb)" stroke-width="2"/>
+  <rect x="2.5" y="2.5" width="415" height="51" rx="12" fill="url(#glass)"/>
+  <rect width="420" height="56" rx="14" fill="url(#sheen)" clip-path="url(#round)"/>
+
+  <g transform="translate(24,18)">
+    <g filter="url(#glow)" opacity="0.6" fill="#37a6ff">
+      <rect x="-0.6" y="-0.6" width="9.2" height="9.2" rx="1.9"/>
+      <rect x="9.4" y="-0.6" width="9.2" height="9.2" rx="1.9"/>
+      <rect x="-0.6" y="9.4" width="9.2" height="9.2" rx="1.9"/>
+      <rect x="9.4" y="9.4" width="9.2" height="9.2" rx="1.9"/>
+    </g>
+    <g fill="url(#win)">
+      <rect x="0" y="0" width="8" height="8" rx="1.7"/>
+      <rect x="10" y="0" width="8" height="8" rx="1.7"/>
+      <rect x="0" y="10" width="8" height="8" rx="1.7"/>
+      <rect x="10" y="10" width="8" height="8" rx="1.7"/>
+    </g>
+    <g fill="url(#winGloss)">
+      <rect x="0" y="0" width="8" height="3.6" rx="1.7"/>
+      <rect x="10" y="0" width="8" height="3.6" rx="1.7"/>
+      <rect x="0" y="10" width="8" height="3.6" rx="1.7"/>
+      <rect x="10" y="10" width="8" height="3.6" rx="1.7"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.7">
+      <rect x="0" y="0" width="8" height="8" rx="1.7"/>
+      <rect x="10" y="0" width="8" height="8" rx="1.7"/>
+      <rect x="0" y="10" width="8" height="8" rx="1.7"/>
+      <rect x="10" y="10" width="8" height="8" rx="1.7"/>
+    </g>
+  </g>
+
+  <text x="196" y="34" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif"
+        font-size="16" font-weight="bold" fill="#ffffff" letter-spacing="1.1">DOWNLOAD NOW</text>
+
+  <text x="400" y="32" text-anchor="end" font-family="Verdana,DejaVu Sans,sans-serif"
+        font-size="10" fill="#cfcfcf" letter-spacing="0.2">1 169 downloads</text>
+  <circle cx="410" cy="28" r="2.4" fill="#8ff0b4"/>
+</svg>
